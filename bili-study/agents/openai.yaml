@@ -1,0 +1,4 @@
+interface:
+  display_name: "哔哩哔哩学习助手"
+  short_description: "在线阅读字幕和画面，不下载视频，整理带时间点的笔记、实操步骤和思维导图，归档飞书个人文档库"
+  default_prompt: "用 $bili-study 在线学习这条 B 站视频，不下载音视频，整理图文笔记、实操清单和思维导图，保存到我的飞书个人文档库。"
